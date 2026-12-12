@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0607-sales-person](https://github.com/nikkiyadav685668-cyber/DSA-CPP/tree/master/0607-sales-person) |
 | [0619-biggest-single-number](https://github.com/nikkiyadav685668-cyber/DSA-CPP/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/nikkiyadav685668-cyber/DSA-CPP/tree/master/0620-not-boring-movies) |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/nikkiyadav685668-cyber/DSA-CPP/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/nikkiyadav685668-cyber/DSA-CPP/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/nikkiyadav685668-cyber/DSA-CPP/tree/master/1148-article-views-i) |
 | [1280-students-and-examinations](https://github.com/nikkiyadav685668-cyber/DSA-CPP/tree/master/1280-students-and-examinations) |
